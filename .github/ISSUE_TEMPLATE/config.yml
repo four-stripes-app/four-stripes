@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Payment or receipt question
+    url: https://polar.sh
+    about: Payments, receipts and refunds are handled by Polar, the store. Use the link in your receipt email.

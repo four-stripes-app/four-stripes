@@ -1,0 +1,11 @@
+name: Idea or feedback
+description: Something you would like to see, or something that feels off.
+labels: ["idea"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: What would you change or add, and why would it make the career better for you?
+    validations:
+      required: true

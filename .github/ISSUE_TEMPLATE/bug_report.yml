@@ -1,0 +1,66 @@
+name: Bug report
+description: Something does not work, or works wrong.
+labels: ["bug"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      description: The number in the file name, e.g. "Four Stripes 0.3.0 portable.exe".
+      placeholder: "0.3.0"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you saw, and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to make it happen again
+      description: The steps just before it went wrong. "I don't know" is fine.
+      placeholder: |
+        1. Opened Roster and bids
+        2. Bid 40 points for a trip to Vienna
+        3. ...
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where in the app?
+      options:
+        - Today
+        - Roster and bids
+        - Flight (in the sim)
+        - Logbook
+        - Crew chat
+        - Jobs / Pilot / Awards
+        - Finance / Shop
+        - Licence or start-up
+        - Somewhere else
+    validations:
+      required: true
+  - type: dropdown
+    id: severity
+    attributes:
+      label: How bad is it?
+      options:
+        - It stops me playing
+        - Annoying, but I can carry on
+        - Small or cosmetic
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Flight details (if it happened during a flight)
+      description: Aircraft, route, and anything special (paused, slewed, crashed, sim restarted...).
+  - type: textarea
+    id: shots
+    attributes:
+      label: Screenshots or log
+      description: |
+        Drag images here. Logs are in the "Four Stripes Data\logs" folder next to the app: attach the newest file if the bug
+        happened during a flight.
